@@ -1,0 +1,13 @@
+{
+  "name": "jiohotstar-app",
+  "version": "1.0.0",
+  "description": "Mini OTT Streaming App",
+  "scripts": {
+    "start": "live-server",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
